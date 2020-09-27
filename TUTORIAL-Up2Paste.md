@@ -289,13 +289,3 @@ Avec le paramètre "name = test", les fichiers générés seront : <br>
 - resultMap.csv => les noms de fichiers dont la syntaxe n'a pas permis de retrouver le nom du média
 
 
-# RAPPEL
-
-Il peut être important de choisir son hébergeur en fonction du pays de résidence de ses serveurs.
-
-https://www.phonandroid.com/hadopi-savoue-desarmee-face-aux-nouveaux-moyens-de-piratage.html<br>
-https://www.zoneadsl.com/dossiers/maison-connectee/hadopi-les-pieges-a-eviter-et-comment-contourner-la-loi.html<br>
-https://www.aeres-evaluation.fr/risques-telechargement-ddl-torrent/<br>
-https://syskb.com/meilleurs-sites-telechargement-direct/ (dernier paragraphe)
-
-
