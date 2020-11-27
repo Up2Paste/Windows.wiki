@@ -20,6 +20,11 @@ Selon le contenu à récupérer (compte ou fichier csv, films ou séries), <br>
 il est nécessaire de préparer la configuration dans le fichier <br>
 `\config\makePastebin.cfg`
 
+Ci-dessous vous retrouverez le détails des champs disponibles.
+
+Mais pour les modifier, il est plus facile d'utiliser l'outil **configU2P.exe**
+
+![image](https://user-images.githubusercontent.com/71938968/100488816-b3c1ea80-3110-11eb-90a7-bdc365c3f8c3.png)
 
 #### EXPORT DE SÉRIES UPTOBOX
 Exemple minimum pour une extraction de séries depuis un compte UptoBox :
