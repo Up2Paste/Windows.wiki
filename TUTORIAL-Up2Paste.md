@@ -11,7 +11,7 @@ Il peut travailler à partir des sources :
 A partir d'un compte Uptobox ou d'un fichier csv, l'outil produit un fichier texte.<br>
 Coller le contenu de ce fichier sur le site PasteBin.com.
 
-Il es préférable d'avoir un compte pasteBin afin de mettre à jour un pasteBin existant.<br>
+Il est préférable d'avoir un compte pasteBin afin de mettre à jour un pasteBin existant.<br>
 Cela évite de supprimer/ajouter le nouvel identifiant dans vStream.<br>
 Et de devoir partager le nouvel  identifiant.
 
@@ -27,11 +27,11 @@ Mais pour les modifier, il est plus facile d'utiliser l'outil **configU2P.exe**
 ![image](https://user-images.githubusercontent.com/71938968/100488816-b3c1ea80-3110-11eb-90a7-bdc365c3f8c3.png)
 
 
-A la fin de la configuration, vous sauvegardez et quitter cet outil.
-Puis vous lancez U2P.exe.
-Si tout ce passe bien, cela va créer un fichier dans le dossier \extractPastebin\
-Vous copier le contenu de ce fichier sur le site pastebin.com.
-Pour que l'identifiant pastebin reste toujours le même, il faut créer un compte pastebin.
+A la fin de la configuration, vous sauvegardez et quitter cet outil.<br>
+Puis vous lancez U2P.exe.<br>
+Si tout ce passe bien, cela va créer un fichier dans le dossier \extractPastebin\ <br>
+Vous copiez le contenu de ce fichier sur le site pastebin.com.<br>
+Pour que l'identifiant pastebin reste toujours le même, il faut créer un compte pastebin.<br>
 
 En renseignant vos identifiants pastebin (ce n'est pas obligatoire), l'outil mettra à jour le contenu de vos différents codes pastes.
 
