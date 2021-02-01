@@ -1,9 +1,15 @@
 L'outil Up2Paste (**U2P**) permet de créer un fichier au format Pastebin pour être utilisé avec vStream.
 
-Il peut travailler à partir des sources :
+Le format supporté par vStream est décrit ici :<br>
+https://github.com/Kodi-vStream/venom-xbmc-addons/wiki/Voir-et-partager-sa-biblioth%C3%A8que-priv%C3%A9e
+
+
+Cet outil peut travailler à partir des sources :
 - Compte UPTOBOX privé
 - Dossier UPTOBOX publique
 - fichier CSV
+
+
 
 
 ### PRINCIPE
