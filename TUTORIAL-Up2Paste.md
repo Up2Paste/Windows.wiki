@@ -134,7 +134,10 @@ Lancement depuis ce programme : U2P.exe
 
 ## PARAMETRES AVANCÉS
 
-Avant de lancer le programme, vous devez modifier le fichier **\config\makePastebin.cfg**.
+Les paramètres avancer se trouve dans le fichier **\config\makePastebin.cfg**.<br>
+Il n'est pas conseillé modifier directement le fichier.<br>
+Il est plus facile d'utiliser l'outil **configU2P.exe**
+
 
 Ci-dessous l'ensemble des paramètres ajustable du fichier.
  
